@@ -1,0 +1,53 @@
+{
+    "monthly_budget": 5000.0,
+    "transactions": [
+        {
+            "id": 1,
+            "type": "income",
+            "category": "Salary",
+            "amount": 5000.0,
+            "date": "2026-08-01",
+            "note": "Monthly Paycheck"
+        },
+        {
+            "id": 2,
+            "type": "expense",
+            "category": "Rent",
+            "amount": 1200.0,
+            "date": "2026-08-01",
+            "note": "Apartment Rent"
+        },
+        {
+            "id": 3,
+            "type": "expense",
+            "category": "Food",
+            "amount": 150.0,
+            "date": "2026-08-02",
+            "note": "Grocery Shopping"
+        },
+        {
+            "id": 4,
+            "type": "expense",
+            "category": "Utilities",
+            "amount": 85.0,
+            "date": "2026-08-02",
+            "note": "Electricity & Wi-Fi"
+        },
+        {
+            "id": 5,
+            "type": "expense",
+            "category": "Shopping",
+            "amount": 45.5,
+            "date": "2026-08-02",
+            "note": "New Headphones"
+        },
+        {
+            "id": 6,
+            "type": "expense",
+            "category": "Shopping",
+            "amount": 45.5,
+            "date": "2026-08-02",
+            "note": "New Headphones"
+        }
+    ]
+}
