@@ -1,5 +1,7 @@
 # Python Mini-Projects Collection 🐍
 
+- **GitHub Repository**: https://github.com/sathvikgade/expense_tracker.git
+
 A collection of 4 practical, well-structured Python mini-projects designed for portfolios and practical utility:
 
 ---
@@ -13,9 +15,11 @@ A collection of 4 practical, well-structured Python mini-projects designed for p
 - **Run**: `python password_security_tool.py`
 
 ### 3. 💰 **Intelligent Expense Tracker & Budget Manager** (`expense_tracker.py`)
+- **GitHub Repository**: https://github.com/sathvikgade/expense_tracker.git
 - **Features**: Records daily income/expenses by category (Rent, Food, Utilities, Shopping), calculates savings rates, and persists financial data to JSON.
 - **Run**: `python expense_tracker.py`
 
 ### 4. 📝 **Automatic Extractive NLP Text Summarizer** (`nlp_text_summarizer.py`)
 - **Features**: Summarizes long articles into top key sentences using TF-IDF term scoring and extracts top 5 document keywords.
 - **Run**: `python nlp_text_summarizer.py`
+
